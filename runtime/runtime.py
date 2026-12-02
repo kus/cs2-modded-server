@@ -407,6 +407,10 @@ def transaction(apply):
         sync_directory(CONTROL)
 
 
+class SteamCMDFailed(RuntimeError):
+    pass
+
+
 def steam(*args):
     # Adopt orphaned wrapper descendants so cleanup can reap them, not just
     # signal them. This runtime requires Linux (as does flock and Compose).
@@ -426,7 +430,10 @@ def steam(*args):
     try:
         signal.pthread_sigmask(signal.SIG_SETMASK, mask)
         output, _ = child.communicate(timeout=float(os.getenv('STEAMCMD_TIMEOUT', '7200')))
-        if child.returncode: raise RuntimeError('SteamCMD failed; fleet remains stopped')
+        if child.returncode:
+            # Anonymous SteamCMD output carries no secrets; keep its verdict in the updater log.
+            tail = ' | '.join([line.strip() for line in output.splitlines() if line.strip()][-3:])
+            raise SteamCMDFailed(f'SteamCMD failed (exit {child.returncode}); fleet remains stopped: {tail}')
         return output
     finally:
         # Includes metadata commands: SteamCMD can update its own files there.
@@ -459,6 +466,31 @@ def mods_digest():
     return digest.hexdigest()
 
 
+def validate_installation():
+    def run():
+        return steam('+force_install_dir', str(BASE), '+login', 'anonymous', '+app_update', '730', 'validate')
+    acf = BASE/'steamapps/appmanifest_730.acf'
+    stale = BASE/'.appmanifest_730.acf.stale'
+    try:
+        output = run()
+    except SteamCMDFailed:
+        # An incremental update first requests the INSTALLED build's depot manifests
+        # unless Steam's depotcache still has them. That cache lives in the updater's
+        # Steam home, not this volume, so recreating the updater loses it, and Steam
+        # answers anonymous requests for superseded manifests with 'Access Denied'.
+        # Without the app manifest SteamCMD verifies the existing files against the
+        # current release instead, which `validate` pays for anyway.
+        if not acf.exists(): raise
+        print('SteamCMD failed with an installed app manifest; retrying as a fresh '
+              'validation of the existing files', flush=True)
+        os.replace(acf, stale)
+        for name in ('downloading', 'temp'):
+            shutil.rmtree(BASE/'steamapps'/name, ignore_errors=True)
+        output = run()
+    stale.unlink(missing_ok=True)
+    return output
+
+
 def install(expected, digest):
     # Journal old AND planned paths before mutation, so interrupted copies are repaired on retry.
     previous = BASE/'.mod-files.json'
@@ -480,7 +512,7 @@ def install(expected, digest):
     for name in journal:
         dest = BASE/name
         if dest.is_symlink() or dest.is_file(): dest.unlink()
-    output = steam('+force_install_dir', str(BASE), '+login', 'anonymous', '+app_update', '730', 'validate')
+    output = validate_installation()
     if "Success! App '730' fully installed" not in output:
         raise RuntimeError('Steam did not confirm a complete installation')
     manifest = (BASE/'steamapps/appmanifest_730.acf').read_text()

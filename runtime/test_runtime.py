@@ -561,4 +561,55 @@ class RuntimeTests(unittest.TestCase):
         self.assertEqual(m.public_build(text),'26393695')
         with self.assertRaises(RuntimeError): m.public_build('Steam network error')
 
+    def fake_steamcmd(self, p, behaviour):
+        # Mirrors Steam denying anonymous requests for an installed build's manifest
+        # once the updater's depotcache no longer holds it ('denied'), or a failure
+        # unrelated to that manifest ('offline').
+        script = p/'steamcmd'
+        script.write_text('#!/bin/sh\n'
+                          'base="$2"; echo "$*" >> "$base/../calls"\n'
+                          'if [ "' + behaviour + '" = offline ]; then echo "Error! App \'730\' state is 0x6 after update job."; exit 8; fi\n'
+                          'if [ -e "$base/steamapps/appmanifest_730.acf" ]; then\n'
+                          '  echo "Error! App \'730\' state is 0x6 after update job."; exit 8; fi\n'
+                          'test -e "$base/steamapps/downloading" && exit 9\n'
+                          'echo \'"buildid" "2"\' > "$base/steamapps/appmanifest_730.acf"\n'
+                          'echo "Success! App \'730\' fully installed."\n')
+        script.chmod(0o755)
+        return script
+
+    def test_validation_recovers_from_denied_installed_manifest(self):
+        import runtime as m
+        with tempfile.TemporaryDirectory() as t:
+            p = pathlib.Path(t)
+            m.BASE = p/'base'; (m.BASE/'steamapps/downloading/730').mkdir(parents=True)
+            (m.BASE/'steamapps/appmanifest_730.acf').write_text('"buildid" "1"')
+            (m.BASE/'game.vpk').write_text('existing files are kept for Steam to verify')
+            os.environ['STEAMCMD'] = str(self.fake_steamcmd(p, 'denied'))
+            try: output = m.validate_installation()
+            finally: del os.environ['STEAMCMD']
+            self.assertIn("fully installed", output)
+            self.assertEqual(len((p/'calls').read_text().splitlines()), 2)
+            self.assertIn('"2"', (m.BASE/'steamapps/appmanifest_730.acf').read_text())
+            self.assertTrue((m.BASE/'game.vpk').exists())
+            self.assertFalse((m.BASE/'.appmanifest_730.acf.stale').exists())
+            self.assertFalse((m.BASE/'steamapps/downloading').exists())
+
+    def test_validation_failure_reports_steam_verdict_and_retries_once(self):
+        import runtime as m
+        with tempfile.TemporaryDirectory() as t:
+            p = pathlib.Path(t)
+            m.BASE = p/'base'; (m.BASE/'steamapps').mkdir(parents=True)
+            (m.BASE/'steamapps/appmanifest_730.acf').write_text('"buildid" "1"')
+            os.environ['STEAMCMD'] = str(self.fake_steamcmd(p, 'offline'))
+            try:
+                with self.assertRaisesRegex(m.SteamCMDFailed, r"exit 8.*state is 0x6"):
+                    m.validate_installation()
+                self.assertEqual(len((p/'calls').read_text().splitlines()), 2)
+                # The superseded manifest stays out of the way, so the next attempt
+                # is a plain fresh validation that does not retry again.
+                self.assertTrue((m.BASE/'.appmanifest_730.acf.stale').exists())
+                with self.assertRaises(m.SteamCMDFailed): m.validate_installation()
+                self.assertEqual(len((p/'calls').read_text().splitlines()), 3)
+            finally: del os.environ['STEAMCMD']
+
 if __name__ == '__main__': unittest.main()
