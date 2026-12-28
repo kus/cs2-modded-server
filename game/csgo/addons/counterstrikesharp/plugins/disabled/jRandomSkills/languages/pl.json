@@ -17,10 +17,10 @@
   "airstrike_hud": "Wybierz cel: {0} s",
 
   "anomaly": "Anomalia",
-  "anomaly_desc": "Kliknij [css_useSkill], aby cofnąć się o kilka sekund w czasie",
+  "anomaly_desc": "Naciśnij [css_useSkill], aby teleportować się tam, gdzie byłeś {0} s temu. Cofasz tylko siebie: zdrowie i polegli gracze nie wracają",
 
   "antyflash": "Anty Flash",
-  "antyflash_desc": "Posiadasz odporność na flash'e, a twoje flash'e trwają 7 sekund",
+  "antyflash_desc": "Jesteś odporny na granaty błyskowo-hukowe, a twoje granaty błyskowo-hukowe działają 7 sekund",
 
   "antyhead": "Żelazna Głowa",
   "antyhead_desc": "Nie otrzymujesz obrażeń w głowę",
@@ -70,7 +70,7 @@
   "blademaster_desc": "Trzymając nóż, masz duże szanse na odparcie strzału",
 
   "blastshot": "Mocne Uderzenie",
-  "blastshot_desc": "Naciśnij Attack2 na MP5, aby wystrzelić granat HE",
+  "blastshot_desc": "Naciśnij Attack2 na MP5, aby wystrzelić granat zaczepny",
 
   "bounty": "Zlecenie Śmierci",
   "bounty_desc": "Wyznacz nagrodę za głowę wroga; kto go zabije, dostaje pieniądze",
@@ -134,6 +134,16 @@
   "cypher": "Kamera",
   "cypher_desc": "Kliknij [css_useSkill], aby utworzyć/przełączyć się na kamerę",
   "cypher_nospace": "Kamera musi być ustawiona pod kątem prostym do ściany",
+  "cypher_hud_date": "DATA: {0}",
+  "cypher_hud_encryption": "SZYFROWANIE: WŁĄCZONE",
+  "cypher_hud_rec": "REC",
+  "cypher_hud_time": "POCZĄTEK NAGRYWANIA: {0}",
+  "cypher_hud_live": "[ TRANSMISJA NA ŻYWO ]",
+  "cypher_hud_camera_name": "KAMERA: {0}",
+  "cypher_hud_system": "SYSTEM ONLINE",
+  "cypher_hud_signal": "BRAK UTRATY SYGNAŁU",
+  "cypher_hud_zoom": "ZOOM OPTYCZNY: 1.0x",
+  "cypher_hud_track": "AUTOMATYCZNE ŚLEDZENIE: WYŁĄCZONE",
 
   "darkness": "Mrok",
   "darkness_desc": "Nadaje efekt ciemności wybranemu przeciwnikowi",
@@ -238,7 +248,7 @@
   "friendlyfire_desc": "Strzelanie do członków drużyny leczy ich",
 
   "frozendecoy": "Zamrażający Wabik",
-  "frozendecoy_desc": "Twój decoy zamraża wszystkich graczy w pobliżu",
+  "frozendecoy_desc": "Twój wabik spowalnia wszystkich graczy w pobliżu",
 
   "gambler": "Hazardzista",
   "gambler_desc": "Wybierz umiejętność z podanej listy.",
@@ -262,7 +272,7 @@
   "glasscannon_hud": "Maks. zdrowie: {0} | Obrażenia: +{1}%",
 
   "glaz": "Glaz",
-  "glaz_desc": "Nie widzisz granatów dymnych",
+  "glaz_desc": "Widzisz przez granaty dymne",
 
   "glitch": "Glitch",
   "glitch_desc": "Wyłączasz radar wybranemu przeciwnikowi",
@@ -289,7 +299,7 @@
   "gravitydecoy_desc": "Twój wabik zmienia grawitację wszystkich w pobliżu",
 
   "grenadier": "Granatnik",
-  "grenadier_desc": "Masz nieskończone granaty odłamkowe",
+  "grenadier_desc": "Masz nieskończone granaty zaczepne",
 
   "healingsmoke": "Leczący Dym",
   "healingsmoke_desc": "Twoje granaty dymne leczą",
@@ -307,7 +317,7 @@
   "hermit_hud": "Za zabójstwo: +{0} HP",
 
   "holyhandgrenade": "Święty Granat Ręczny",
-  "holyhandgrenade_desc": "Twoje granaty uderzeniowe zadają podwójne obrażenia i mają podwójny zasięg",
+  "holyhandgrenade_desc": "Twoje granaty zaczepne zadają podwójne obrażenia i mają podwójny zasięg",
 
   "homingnades": "Naprowadzane Granaty",
   "homingnades_desc": "Twoje granaty (z wyjątkiem dymnych) są przyciągane do wrogów",
@@ -322,7 +332,9 @@
   "hunter_desc": "Wrogowie z {0}% zdrowia lub mniej pojawiają się na twoim radarze",
 
   "iana": "Hologram",
-  "iana_desc": "Kliknij [css_useSkill], aby sterować hologramem przez kilka sekund",
+  "iana_desc": "Naciśnij [css_useSkill], aby przez {0} s zwiadować jako hologram, bez broni. Ciało zostaje na miejscu; ponowne naciśnięcie lub trafienie cię do niego przywraca",
+  "iana_hud_active": "HOLOGRAM AKTYWNY",
+  "iana_hud_timer": "POZOSTAŁY CZAS: {0}s",
 
   "illiterate": "Analfabeta",
   "illiterate_desc": "Dopóki żyjesz, Twoi wrogowie nie potrafią czytać",
@@ -384,7 +396,7 @@
   "jumpingjack_hud": "Skok +{0} HP",
 
   "killerflash": "Zabójczy Flash",
-  "killerflash_desc": "Każdy całkowicie oślepiony twoim granatem umiera (również ty)",
+  "killerflash_desc": "Każdy całkowicie oślepiony twoim granatem błyskowo-hukowym umiera (również ty)",
   "killerflash_hud": "Wrogowie oślepieni na {0} s+ giną",
 
   "knockback": "Odrzut",
@@ -423,7 +435,7 @@
   "medic_desc": "Kliknij [css_useSkill], aby użyć ładunku leczniczego, który przywraca 50 punktów zdrowia",
 
   "miner": "Bomberman",
-  "miner_desc": "Twoje granaty HE wybuchają tylko wtedy, gdy w pobliżu jest wróg",
+  "miner_desc": "Twoje granaty zaczepne wybuchają tylko wtedy, gdy w pobliżu jest wróg",
 
   "moneyswap": "Skarbówka",
   "moneyswap_desc": "Wybierasz gracza, z którym chcesz zamienić się pieniędzmi",
@@ -525,7 +537,7 @@
   "push_desc2": "Twoje szanse na odepchnięcie wroga to: {0}%",
 
   "pyro": "Pyro",
-  "pyro_desc": "Molotow przywraca zdrowie",
+  "pyro_desc": "Koktajl Mołotowa przywraca zdrowie",
 
   "quickshot": "Szybkostrzelność",
   "quickshot_desc": "Wszystkie pociski są wystrzeliwane bardzo szybko",
@@ -560,8 +572,9 @@
   "returntosender_desc": "Pierwsze trafienie wroga powoduje, że wraca on na swój resp",
 
   "rewind": "Cofnięcie",
-  "rewind_desc": "Naciśnij [css_useSkill], aby zostawić znacznik i wkrótce do niego wrócić",
-  "rewind_pending_info": "POWRÓT: {0}",
+  "rewind_desc": "Naciśnij [css_useSkill], aby zostawić znacznik: po {0} s teleportujesz się do niego. Naciśnij ponownie, aby anulować",
+  "rewind_pending_info": "POWRÓT: {0} | [css_useSkill] anuluje",
+  "rewind_cancel_info": "Powrót anulowany",
 
   "richboy": "Bogacz",
   "richboy_desc": "Na początku rundy otrzymujesz losową kwotę gotówki",
@@ -657,7 +670,7 @@
   "titan_desc": "Rośniesz i zyskujesz więcej zdrowia i obrażeń",
 
   "toxicsmoke": "Toksyczny Dym",
-  "toxicsmoke_desc": "Twoje granaty dymny zadają obrażenia",
+  "toxicsmoke_desc": "Twoje granaty dymne zadają obrażenia",
   "toxicsmoke_hud": "Obrażenia: {0}/s",
 
   "tripwire": "Linka z Drutu",
@@ -767,5 +780,42 @@
 
   "menu_controlls_scroll": "W/S – Przewijanie",
   "menu_controlls_padding": "    |    ",
-  "menu_controlls_select": "E - Wybierz"
+  "menu_controlls_select": "E - Wybierz",
+  "menu_controlls_close": "R - Zamknij",
+  "wheel_vip": "Większe szanse",
+  "rarity_common": "Pospolita",
+  "rarity_uncommon": "Niepospolita",
+  "rarity_rare": "Rzadka",
+  "rarity_epic": "Epicka",
+  "rarity_legendary": "Legendarna",
+  "hud_edit_title": "Edytor HUD",
+  "hud_edit_hint": "Kliknij pole na ekranie, aby przenieść tam wybrany element",
+  "hud_edit_elements": "Elementy",
+  "hud_edit_size": "Rozmiar",
+  "hud_edit_background": "Tło",
+  "hud_edit_position": "Pozycja",
+  "hud_edit_default": "Domyślna",
+  "hud_edit_center": "Środek",
+  "hud_edit_all": "Wszystkie",
+  "hud_edit_apply": "Zastosuj rozmiar i tło",
+  "hud_edit_reset": "Resetuj",
+  "hud_edit_side": "Przenieś okno na drugą stronę",
+  "hud_edit_el_skill": "Panel mocy",
+  "hud_edit_el_curse": "Klątwy na tobie",
+  "hud_edit_el_report": "Raport obrażeń",
+  "hud_edit_el_wheel": "Koło mocy",
+  "hud_edit_el_menu": "Menu wyboru",
+  "set_health": "Zdrowie zostało ustawione.",
+  "planted_bomb_spawned": "Podłożona bomba została utworzona. Wybuchnie za {0} s.",
+  "bot_placed_not_found": "Nie znaleziono bota do ustawienia.",
+  "bot_placed": "Bot został ustawiony na twojej pozycji.",
+  "selectplayerskill_used_info": "Twoja umiejętność została już użyta.",
+  "secondwind": "Drugi oddech",
+  "secondwind_desc": "Raz na rundę trafienie, po którym zostałoby ci {0} HP lub mniej, natychmiast leczy cię o {1} HP i zmniejsza otrzymywane obrażenia o {2}% na {3} s",
+  "secondwind_triggered": "Drugi oddech zadziałał!",
+  "scavenger": "Padlinożerca",
+  "scavenger_desc": "Za każde zabójstwo odzyskujesz {0} HP i dostajesz {1}$",
+  "laststand": "Ostatni bastion",
+  "laststand_desc": "Gdy zostajesz ostatnim żywym w drużynie, natychmiast leczysz {0} HP i otrzymujesz {1} pancerza",
+  "laststand_triggered": "Ostatni bastion! Zostałeś ostatnim żywym."
 }

@@ -17,7 +17,7 @@
   "airstrike_hud": "Ziel wählen: {0} s",
 
   "anomaly": "Anomalie",
-  "anomaly_desc": "Drücke [css_useSkill], um einige Sekunden in der Zeit zurückzuspringen",
+  "anomaly_desc": "Drücke [css_useSkill], um dorthin zu springen, wo du vor {0} Sekunden warst. Nur du bewegst dich: Leben und tote Spieler kehren nicht zurück",
 
   "antyflash": "Anti-Flash",
   "antyflash_desc": "Du bist immun gegen Blendgranaten und deine Blendgranaten halten 7 Sekunden lang",
@@ -62,7 +62,7 @@
   "moneyswap_select_info": "Geld mit Spieler tauschen:",
 
   "baseball": "Baseballspieler",
-  "baseball_desc": "Deine Attrappe prallt von Wänden ab und tötet einen Gegner sofort beim Aufprall.",
+  "baseball_desc": "Deine Ködergranate prallt von Wänden ab und tötet einen Gegner sofort beim Aufprall",
 
   "behind": "Feind drehen",
   "behind_desc": "Du hast eine zufällige Chance, einen Feind um 180 Grad zu drehen, wenn du ihn triffst",
@@ -76,7 +76,7 @@
   "blademaster_desc": "Wenn du ein Messer hältst, hast du eine hohe Chance, einen Schuss abzuwehren",
 
   "blastshot": "Explosivschuss",
-  "blastshot_desc": "Drücke Attack2 mit der MP5, um eine HE-Granate abzufeuern",
+  "blastshot_desc": "Drücke Attack2 mit der MP5, um eine Splittergranate abzufeuern",
 
   "bounty": "Kopfgeld",
   "bounty_desc": "Setze ein Kopfgeld auf einen Gegner aus; wer ihn tötet, bekommt das Geld",
@@ -93,7 +93,7 @@
   "bowlegs_disable_info": "Deine Beine sind wieder normal.",
 
   "breachzone": "Durchbruchszone",
-  "breachzone_desc": "Dein Köder erzeugt eine Zone, die Schaden und Schadensresistenz erhöht",
+  "breachzone_desc": "Deine Ködergranate erzeugt eine Zone, die Schaden und Schadensresistenz erhöht",
   "breachzone_hud": "DMG: +{0}% | RES: +{1}%",
 
   "bunnyhop": "Hase",
@@ -137,6 +137,16 @@
   "cypher": "Kamera",
   "cypher_desc": "Klicken Sie auf [css_useSkill], um eine Kamera zu erstellen/zu wechseln",
   "cypher_nospace": "Die Kamera muss im rechten Winkel zur Wand positioniert werden",
+  "cypher_hud_date": "DATUM: {0}",
+  "cypher_hud_encryption": "VERSCHLÜSSELUNG: AKTIVIERT",
+  "cypher_hud_rec": "REC",
+  "cypher_hud_time": "AUFNAHMESTART: {0}",
+  "cypher_hud_live": "[ LIVE-ÜBERTRAGUNG ]",
+  "cypher_hud_camera_name": "KAMERA: {0}",
+  "cypher_hud_system": "SYSTEM BETRIEBSBEREIT",
+  "cypher_hud_signal": "KEIN SIGNALVERLUST",
+  "cypher_hud_zoom": "OPTISCHER ZOOM: 1.0x",
+  "cypher_hud_track": "AUTOMATISCHE VERFOLGUNG: AUS",
 
   "darkness": "Dunkelheit",
   "darkness_desc": "Wendet einen Dunkelheitseffekt auf einen ausgewählten Gegner an",
@@ -221,7 +231,7 @@
   "fastreload_desc": "Klicke auf [css_useSkill], um die Waffe, die du gerade hältst, nachzuladen",
 
   "firerain": "Feuerregen",
-  "firerain_desc": "Wirf einen Köder, um einen Regen aus Molotows auszulösen",
+  "firerain_desc": "Wirf eine Ködergranate, um einen Regen aus Molotows auszulösen",
 
   "flash": "Blitz",
   "flash_desc": "Zufällige Spielergeschwindigkeit zu Beginn der Runde",
@@ -240,8 +250,8 @@
   "friendlyfire": "Friendly Fire",
   "friendlyfire_desc": "Das Schießen auf Teamkameraden heilt sie",
 
-  "frozendecoy": "Eisige Attrappe",
-  "frozendecoy_desc": "Deine Attrappe friert alle Spieler in der Nähe ein",
+  "frozendecoy": "Eisige Ködergranate",
+  "frozendecoy_desc": "Deine Ködergranate verlangsamt alle Spieler in der Nähe",
 
   "gambler": "Zocker",
   "gambler_desc": "Wähle eine Fertigkeit aus der Liste aus.",
@@ -288,11 +298,11 @@
   "grapple_no_anchor_info": "Keine Oberfläche zum Einhaken.",
   "grapple_pulling_info": "ZUG",
 
-  "gravitydecoy": "Schwerkraft-Ablenker",
-  "gravitydecoy_desc": "Dein Ablenkungsköder verändert die Schwerkraft aller in der Nähe",
+  "gravitydecoy": "Schwerkraft-Ködergranate",
+  "gravitydecoy_desc": "Deine Ködergranate verändert die Schwerkraft aller in der Nähe",
 
   "grenadier": "Grenadier",
-  "grenadier_desc": "Du hast unendlich viele Granaten",
+  "grenadier_desc": "Du hast unendlich viele Splittergranaten",
 
   "healingsmoke": "Heilender Rauch",
   "healingsmoke_desc": "Deine Rauchgranaten heilen",
@@ -310,10 +320,10 @@
   "hermit_hud": "Pro Kill: +{0} HP",
 
   "holyhandgrenade": "Heilige Handgranate",
-  "holyhandgrenade_desc": "Deine HE-Granaten verursachen doppelten Schaden und haben doppelte Reichweite",
+  "holyhandgrenade_desc": "Deine Splittergranaten verursachen doppelten Schaden und haben doppelte Reichweite",
 
   "homingnades": "Zielsuchende Granaten",
-  "homingnades_desc": "Deine Granaten (außer Smokes) werden von Gegnern angezogen",
+  "homingnades_desc": "Deine Granaten (außer Rauchgranaten) werden von Gegnern angezogen",
 
   "hotbomb": "Heiße Bombe",
   "hotbomb_desc": "Solange du am Leben bist, fügt die Bombe ihrem Träger Schaden zu",
@@ -322,7 +332,9 @@
   "hotbomb_hud": "C4-Träger: {1} Schaden/{0} s",
 
   "iana": "Hologramm",
-  "iana_desc": "Klicken Sie auf [css_useSkill], um Ihr Hologramm für einige Sekunden zu steuern",
+  "iana_desc": "Drücke [css_useSkill], um {0} Sekunden als Hologramm ohne Waffen zu spähen. Dein Körper bleibt stehen; erneutes Drücken oder ein Treffer bringt dich zurück",
+  "iana_hud_active": "HOLOGRAMM AKTIV",
+  "iana_hud_timer": "VERBLEIBENDE ZEIT: {0}s",
 
   "illiterate": "Analphabet",
   "illiterate_desc": "Solange du am Leben bist, können deine Feinde nichts lesen",
@@ -406,8 +418,8 @@
   "longzeus": "Langer Zeus",
   "longzeus_desc": "Zeus verursacht unabhängig von der Entfernung Schaden",
 
-  "magneticdecoy": "Magnetischer Köder",
-  "magneticdecoy_desc": "Dein Köder zieht Spieler in der Nähe zu sich heran",
+  "magneticdecoy": "Magnetische Ködergranate",
+  "magneticdecoy_desc": "Deine Ködergranate zieht Spieler in der Nähe zu sich heran",
 
   "magneto": "Magneto",
   "magneto_desc": "Alle feindlichen Granaten werden von dir weggestoßen",
@@ -423,7 +435,7 @@
   "medic_desc": "Klicke auf [css_useSkill], um eine Heilungsladung zu verwenden, die 50 Gesundheitspunkte wiederherstellt",
 
   "miner": "Bomben-Miner",
-  "miner_desc": "Deine HE-Granate explodiert nur, wenn ein Gegner in der Nähe ist",
+  "miner_desc": "Deine Splittergranate explodiert nur, wenn ein Gegner in der Nähe ist",
 
   "bankrupt": "Bankrott",
   "bankrupt_desc": "Wähle den Spieler aus, der sein gesamtes Geld verlieren wird",
@@ -525,7 +537,7 @@
   "push_desc2": "Deine Chancen, den Gegner zurückzustoßen, betragen: {0} %",
 
   "pyro": "Pyro",
-  "pyro_desc": "Molotow-Cocktail stellt Gesundheit wieder her",
+  "pyro_desc": "Molotow stellt Gesundheit wieder her",
 
   "quickshot": "Schnellfeuer",
   "quickshot_desc": "Alle Kugeln werden sehr schnell abgefeuert",
@@ -560,8 +572,9 @@
   "returntosender_desc": "Der erste Treffer eines Gegners schickt ihn zurück zu seinem Spawn",
 
   "rewind": "Rückspulen",
-  "rewind_desc": "Drücke [css_useSkill], um hier eine Marke zu setzen und kurz darauf dorthin zurückzukehren",
-  "rewind_pending_info": "RÜCKKEHR: {0}",
+  "rewind_desc": "Drücke [css_useSkill], um eine Marke zu setzen: Nach {0} Sekunden wirst du dorthin teleportiert. Erneut drücken bricht ab",
+  "rewind_pending_info": "RÜCKKEHR: {0} | [css_useSkill] bricht ab",
+  "rewind_cancel_info": "Rückkehr abgebrochen",
 
   "richboy": "Rich Boy",
   "richboy_desc": "Du erhältst zu Beginn der Runde einen zufälligen Geldbetrag",
@@ -651,7 +664,7 @@
   "throwingknife_desc": "Klicke [css_useSkill], um ein Messer zu werfen. Aber nimm dich vor anderen in Acht",
 
   "thundergod": "Donnergott",
-  "thundergod_desc": "Dein Köder trifft nahe Gegner mit Blitzen",
+  "thundergod_desc": "Deine Ködergranate trifft nahe Gegner mit Blitzen",
 
   "titan": "Titan",
   "titan_desc": "Du wirst größer und bekommst mehr Leben und Schaden",
@@ -714,7 +727,7 @@
   "enemy_skill": "Fähigkeit des Gegners",
   "observer_skill": "Fähigkeit des Spielers",
   "welcome_message": "Willkommen {PLAYER} bei {SERVER_NAME}",
-  "drawing_skill": "Eine Fertigkeit zeichnen",
+  "drawing_skill": "Fertigkeit wird ausgelost",
   "disabled_weapon": "Du kannst diese Waffe nicht verwenden",
 
   "hud_info": "Warte weitere {0} Sekunden",
@@ -767,5 +780,42 @@
 
   "menu_controlls_scroll": "W/S – Scrollen",
   "menu_controlls_padding": "    |    ",
-  "menu_controlls_select": "E – Auswählen"
+  "menu_controlls_select": "E – Auswählen",
+  "menu_controlls_close": "R – Schließen",
+  "wheel_vip": "Bessere Chancen",
+  "rarity_common": "Gewöhnlich",
+  "rarity_uncommon": "Ungewöhnlich",
+  "rarity_rare": "Selten",
+  "rarity_epic": "Episch",
+  "rarity_legendary": "Legendär",
+  "hud_edit_title": "HUD-Editor",
+  "hud_edit_hint": "Klicke ein Feld an, um das gewählte Element dorthin zu verschieben",
+  "hud_edit_elements": "Elemente",
+  "hud_edit_size": "Größe",
+  "hud_edit_background": "Hintergrund",
+  "hud_edit_position": "Position",
+  "hud_edit_default": "Standard",
+  "hud_edit_center": "Mitte",
+  "hud_edit_all": "Alle Elemente",
+  "hud_edit_apply": "Größe und Hintergrund übernehmen",
+  "hud_edit_reset": "Zurücksetzen",
+  "hud_edit_side": "Fenster auf die andere Seite",
+  "hud_edit_el_skill": "Fertigkeit",
+  "hud_edit_el_curse": "Flüche auf dir",
+  "hud_edit_el_report": "Schadensbericht",
+  "hud_edit_el_wheel": "Glücksrad",
+  "hud_edit_el_menu": "Auswahlmenü",
+  "set_health": "Die Gesundheit wurde gesetzt.",
+  "planted_bomb_spawned": "Eine gelegte Bombe wurde erzeugt. Sie explodiert in {0} Sekunden.",
+  "bot_placed_not_found": "Kein Bot zum Platzieren gefunden.",
+  "bot_placed": "Der Bot wurde an deiner Position platziert.",
+  "selectplayerskill_used_info": "Deine Fähigkeit wurde bereits benutzt.",
+  "secondwind": "Zweiter Atem",
+  "secondwind_desc": "Einmal pro Runde heilt dich ein Treffer, der dich auf {0} HP oder weniger bringen würde, sofort um {1} HP und senkt den erlittenen Schaden {3} s lang um {2}%",
+  "secondwind_triggered": "Zweiter Atem aktiviert!",
+  "scavenger": "Plünderer",
+  "scavenger_desc": "Jeder Kill stellt {0} HP wieder her und gibt dir {1}$",
+  "laststand": "Letztes Gefecht",
+  "laststand_desc": "Wenn du der letzte Überlebende deines Teams wirst, heilst du sofort {0} HP und erhältst {1} Rüstung",
+  "laststand_triggered": "Letztes Gefecht! Du bist der Letzte, der noch steht."
 }

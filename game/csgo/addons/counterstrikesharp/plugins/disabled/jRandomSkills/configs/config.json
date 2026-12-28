@@ -5,6 +5,7 @@
   "KillerSkillChatInfo": true,
   "TeamMateSkillChatInfo": true,
   "SummaryAfterTheRound": true,
+  "SkillDamageReport": true,
   "EnableBotSkills": true,
   "EnableBotKickDebug": false,
   "EnableFullForceUpdate": false,
@@ -35,6 +36,13 @@
     "Rare": 0.14,
     "Epic": 0.07,
     "Legendary": 0.01
+  },
+  "RarityColors": {
+    "Common": "#8BBFEB",
+    "Uncommon": "#BE6BFE",
+    "Rare": "#E314F1",
+    "Epic": "#F14D4B",
+    "Legendary": "#FFD900"
   },
   "CurseSkillPerPlayer": null,
   "ShowDecoyRing": true,
@@ -141,19 +149,29 @@
     "WSADMenuItemLineColor": "white",
     "WSADMenuItemHoverLineColor": "orange",
     "WSADMenuItemLineSize": "sm",
-    "WSADMenuVisibleItems": 3,
+    "WSADMenuVisibleItems": 4,
     "WSADMenuControllsLineSize": "sm",
     "WSADMenuControllsLineColor1": "cyan",
     "WSADMenuControllsLineColor2": "white",
     "WSADMenuControllsLineColor3": "green"
   },
+  "SkillWheel": {
+    "Enabled": true,
+    "Seconds": 5.0,
+    "TickSound": "UIPanorama.container_weapon_ticker",
+    "ResultSound": "UIPanorama.container_sticker_reveal",
+    "SoundVolume": 0.5
+  },
   "PanoramaHud": {
     "Enabled": false,
-    "Layout": "panorama/layout/custom_game/jrandomskills/simple_skills.xml",
+    "Layout": "panorama/layout/custom_game/jrandomskills/skills.xml",
     "Font": "stratum",
     "FontSize": 100,
-    "yOffset": 1,
-    "ySpecOffset": 9,
+    "MenuVisibleItems": 7,
+    "KillIcons": true,
+    "SkillEffects": true,
+    "yOffset": 11,
+    "ySpecOffset": 11,
     "xOffset": 0
   },
   "ChatMessage": {
