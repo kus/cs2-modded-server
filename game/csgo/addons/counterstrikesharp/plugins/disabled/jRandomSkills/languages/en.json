@@ -17,7 +17,7 @@
   "airstrike_hud": "Pick target: {0}s",
 
   "anomaly": "Anomaly",
-  "anomaly_desc": "Click [css_useSkill] to rewind a few seconds back in time",
+  "anomaly_desc": "Click [css_useSkill] to teleport to where you stood {0} seconds ago. Only you move: health and dead players do not come back",
 
   "antyflash": "Anti-Flash",
   "antyflash_desc": "You are immune to flashbangs, and your flashbangs last 7 seconds",
@@ -137,6 +137,16 @@
   "cypher": "Cypher",
   "cypher_desc": "Click [css_useSkill] to create/switch to a camera",
   "cypher_nospace": "The camera must be positioned at right angles to the wall",
+  "cypher_hud_date": "DAT: {0}",
+  "cypher_hud_encryption": "ENCRYPTION: ENABLED",
+  "cypher_hud_rec": "REC",
+  "cypher_hud_time": "REC START: {0}",
+  "cypher_hud_live": "[ LIVE TRANSMISSION ]",
+  "cypher_hud_camera_name": "CAM: {0}",
+  "cypher_hud_system": "SYSTEM ONLINE",
+  "cypher_hud_signal": "NO SIGNAL LOSS",
+  "cypher_hud_zoom": "OPTICAL ZOOM: 1.0x",
+  "cypher_hud_track": "AUTO-TRACK: OFF",
 
   "darkness": "Darkness",
   "darkness_desc": "Applies a darkness effect to a chosen enemy",
@@ -284,7 +294,7 @@
   "gravitydecoy_desc": "Your decoy changes the gravity of everyone nearby",
 
   "grenadier": "Grenadier",
-  "grenadier_desc": "You have infinite hegrenade",
+  "grenadier_desc": "You have infinite HE grenades",
 
   "healingchicken": "Healing Chicken",
   "healingchicken_desc": "Your chickens heal you while you are nearby",
@@ -314,7 +324,9 @@
   "hotbomb_hud": "C4 carrier: {1} dmg/{0}s",
 
   "iana": "Hologram",
-  "iana_desc": "Click [css_useSkill] to control your hologram for a few seconds",
+  "iana_desc": "Click [css_useSkill] to scout as a hologram for {0} seconds, without weapons. Your body stays here; press again or take a hit to return to it",
+  "iana_hud_active": "HOLOGRAM ACTIVE",
+  "iana_hud_timer": "TIME REMAINING: {0}s",
 
   "illiterate": "Illiterate",
   "illiterate_desc": "As long as you are alive, your enemies cannot read",
@@ -415,7 +427,7 @@
   "medic_desc": "Click [css_useSkill] to use a healing charge that restores 50 health",
 
   "miner": "Bomb Miner",
-  "miner_desc": "Your HE grenade only explode when there is an enemy nearby",
+  "miner_desc": "Your HE grenade only explodes when there is an enemy nearby",
 
   "bankrupt": "Bankrupt",
   "bankrupt_desc": "Choose the player who will lose all their money",
@@ -560,8 +572,9 @@
   "returntosender_desc": "The first hit on an enemy sends them back to their spawn",
 
   "rewind": "Rewind",
-  "rewind_desc": "Click [css_useSkill] to drop a marker where you stand and return to it shortly after",
-  "rewind_pending_info": "RETURN: {0}",
+  "rewind_desc": "Click [css_useSkill] to leave a mark: you teleport back to it after {0} seconds. Press again to cancel",
+  "rewind_pending_info": "RETURN: {0} | [css_useSkill] cancels",
+  "rewind_cancel_info": "Return cancelled",
 
   "richboy": "Rich Boy",
   "richboy_desc": "You receive a random amount of money at the start of the round",
@@ -767,5 +780,42 @@
 
   "menu_controlls_scroll": "W/S - Scroll",
   "menu_controlls_padding": "   |   ",
-  "menu_controlls_select": "E - Select"
+  "menu_controlls_select": "E - Select",
+  "menu_controlls_close": "R - Close",
+  "wheel_vip": "Better odds",
+  "rarity_common": "Common",
+  "rarity_uncommon": "Uncommon",
+  "rarity_rare": "Rare",
+  "rarity_epic": "Epic",
+  "rarity_legendary": "Legendary",
+  "hud_edit_title": "HUD editor",
+  "hud_edit_hint": "Click a square on the screen to move the selected element there",
+  "hud_edit_elements": "Elements",
+  "hud_edit_size": "Size",
+  "hud_edit_background": "Background",
+  "hud_edit_position": "Position",
+  "hud_edit_default": "Default",
+  "hud_edit_center": "Center",
+  "hud_edit_all": "All elements",
+  "hud_edit_apply": "Apply this size and background",
+  "hud_edit_reset": "Reset",
+  "hud_edit_side": "Move window to the other side",
+  "hud_edit_el_skill": "Skill panel",
+  "hud_edit_el_curse": "Curses on you",
+  "hud_edit_el_report": "Damage report",
+  "hud_edit_el_wheel": "Skill wheel",
+  "hud_edit_el_menu": "Selection menu",
+  "set_health": "Health has been set.",
+  "planted_bomb_spawned": "Planted bomb spawned. It will explode in {0} seconds.",
+  "bot_placed_not_found": "No bot found to place.",
+  "bot_placed": "The bot has been placed at your position.",
+  "selectplayerskill_used_info": "Your skill has already been used.",
+  "secondwind": "Second Wind",
+  "secondwind_desc": "Once per round, a hit that would leave you at {0} HP or less instantly heals you for {1} HP and cuts the damage you take by {2}% for {3} s",
+  "secondwind_triggered": "Second Wind kicked in!",
+  "scavenger": "Scavenger",
+  "scavenger_desc": "Every kill restores {0} HP and gives you {1}$",
+  "laststand": "Last Stand",
+  "laststand_desc": "When you become the last survivor of your team, you instantly heal {0} HP and get {1} armor",
+  "laststand_triggered": "Last Stand! You are the last one standing."
 }

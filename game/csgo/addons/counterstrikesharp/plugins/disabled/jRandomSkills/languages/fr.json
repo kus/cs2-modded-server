@@ -17,10 +17,10 @@
   "airstrike_hud": "Choisis une cible : {0} s",
 
   "anomaly": "Anomalie",
-  "anomaly_desc": "Appuyez sur [css_useSkill] pour remonter de quelques secondes dans le temps",
+  "anomaly_desc": "Appuie sur [css_useSkill] pour te téléporter là où tu étais il y a {0} secondes. Toi seul bouges : ni la vie ni les morts ne reviennent",
 
   "antyflash": "Anti-Flash",
-  "antyflash_desc": "Vous êtes immunisé contre les flashbangs, et vos flashbangs durent 7 secondes",
+  "antyflash_desc": "Vous êtes immunisé contre les GSS, et vos GSS durent 7 secondes",
 
   "antyhead": "Tête de Fer",
   "antyhead_desc": "Vous ne subissez aucun dégât des headshots",
@@ -62,7 +62,7 @@
   "moneyswap_select_info": "Échanger de l’argent avec le joueur :",
 
   "baseball": "Joueur de Baseball",
-  "baseball_desc": "Votre leurre rebondit sur les murs et tue instantanément un ennemi à l’impact",
+  "baseball_desc": "Votre grenade leurre rebondit sur les murs et tue instantanément un ennemi à l’impact",
 
   "behind": "Rotation Ennemie",
   "behind_desc": "Vous avez une chance aléatoire de retourner un ennemi à 180° en le touchant",
@@ -76,7 +76,7 @@
   "blademaster_desc": "En tenant un couteau, vous avez une forte chance de dévier un tir",
 
   "blastshot": "Tir explosif",
-  "blastshot_desc": "Appuyez sur Attack2 avec le MP5 pour tirer une grenade HE",
+  "blastshot_desc": "Appuyez sur Attack2 avec le MP5 pour tirer une grenade explosive",
 
   "bounty": "Prime",
   "bounty_desc": "Mets une prime sur la tête d'un ennemi ; celui qui le tue empoche l'argent",
@@ -137,6 +137,16 @@
   "cypher": "Caméra",
   "cypher_desc": "Cliquez sur [css_useSkill] pour créer/passer à une caméra.",
   "cypher_nospace": "La caméra doit être positionnée à angle droit par rapport au mur",
+  "cypher_hud_date": "DATE : {0}",
+  "cypher_hud_encryption": "CHIFFREMENT : ACTIVÉ",
+  "cypher_hud_rec": "REC",
+  "cypher_hud_time": "DÉBUT DE L'ENREGISTREMENT : {0}",
+  "cypher_hud_live": "[ TRANSMISSION EN DIRECT ]",
+  "cypher_hud_camera_name": "CAM : {0}",
+  "cypher_hud_system": "SYSTÈME EN LIGNE",
+  "cypher_hud_signal": "AUCUNE PERTE DE SIGNAL",
+  "cypher_hud_zoom": "ZOOM OPTIQUE : 1.0x",
+  "cypher_hud_track": "SUIVI AUTOMATIQUE : DÉSACTIVÉ",
 
   "darkness": "Obscurité",
   "darkness_desc": "Applique un effet d’obscurité à un ennemi choisi",
@@ -221,7 +231,7 @@
   "fastreload_desc": "Appuyez sur [css_useSkill] pour recharger l’arme que vous tenez",
 
   "firerain": "Pluie de feu",
-  "firerain_desc": "Lancez un leurre pour déclencher une pluie de cocktails Molotov",
+  "firerain_desc": "Lancez une grenade leurre pour déclencher une pluie de cocktails Molotov",
 
   "flash": "Flash",
   "flash_desc": "Vitesse de joueur aléatoire au début du round",
@@ -292,7 +302,7 @@
   "gravitydecoy_desc": "Ton leurre modifie la gravité de tous ceux qui sont à proximité",
 
   "grenadier": "Grenadier",
-  "grenadier_desc": "Tu as des grenades HE infinies",
+  "grenadier_desc": "Vous avez des grenades explosives infinies",
 
   "healingsmoke": "Fumigène Soin",
   "healingsmoke_desc": "Vos fumigènes soignent",
@@ -310,7 +320,7 @@
   "hermit_hud": "Par kill : +{0} PV",
 
   "holyhandgrenade": "Grenade Sacrée",
-  "holyhandgrenade_desc": "Vos grenades HE infligent le double de dégâts et ont une portée doublée",
+  "holyhandgrenade_desc": "Vos grenades explosives infligent le double de dégâts et ont une portée doublée",
 
   "homingnades": "Grenades à tête chercheuse",
   "homingnades_desc": "Vos grenades (sauf les fumigènes) sont attirées par les ennemis",
@@ -322,7 +332,9 @@
   "hotbomb_hud": "Porteur C4 : {1} dégâts/{0} s",
 
   "iana": "Hologramme",
-  "iana_desc": "Cliquez sur [css_useSkill] pour contrôler votre hologramme pendant quelques secondes",
+  "iana_desc": "Appuie sur [css_useSkill] pour explorer en hologramme {0} secondes, sans arme. Ton corps reste sur place ; appuie encore ou sois touché pour y revenir",
+  "iana_hud_active": "HOLOGRAMME ACTIF",
+  "iana_hud_timer": "TEMPS RESTANT : {0}s",
 
   "illiterate": "Illettré",
   "illiterate_desc": "Tant que vous êtes en vie, vos ennemis ne peuvent pas lire",
@@ -384,7 +396,7 @@
   "jumpingjack_hud": "Saut +{0} PV",
 
   "killerflash": "Flash Mortel",
-  "killerflash_desc": "Toute personne totalement aveuglée par votre flashbang meurt (y compris vous)",
+  "killerflash_desc": "Toute personne totalement aveuglée par votre GSS meurt (y compris vous)",
   "killerflash_hud": "Ennemis aveuglés {0} s+ meurent",
 
   "knockback": "Repoussement",
@@ -410,7 +422,7 @@
   "magneticdecoy_desc": "Votre leurre attire les joueurs à proximité vers lui",
 
   "magneto": "Magneto",
-  "magneto_desc": "Toutes les grenades ennemies są repoussées loin de vous",
+  "magneto_desc": "Toutes les grenades ennemies sont repoussées loin de vous",
 
   "magnifier": "Loupe",
   "magnifier_desc": "Force l’écran de l’ennemi à zoomer, réduisant son champ de vision",
@@ -423,7 +435,7 @@
   "medic_desc": "Appuyez sur [css_useSkill] pour utiliser une charge de soin qui restaure 50 PV",
 
   "miner": "Poseur de mines",
-  "miner_desc": "Votre grenade HE n'explose que lorsqu'un ennemi est à proximité",
+  "miner_desc": "Votre grenade explosive n'explose que lorsqu'un ennemi est à proximité",
 
   "bankrupt": "Faillite",
   "bankrupt_desc": "Choisissez le joueur qui perdra tout son argent",
@@ -560,8 +572,9 @@
   "returntosender_desc": "Le premier coup porté à un ennemi le renvoie à son spawn",
 
   "rewind": "Rembobinage",
-  "rewind_desc": "Appuie sur [css_useSkill] pour poser un repère ici et y revenir peu après",
-  "rewind_pending_info": "RETOUR : {0}",
+  "rewind_desc": "Appuie sur [css_useSkill] pour poser un repère : tu y es téléporté après {0} secondes. Appuie encore pour annuler",
+  "rewind_pending_info": "RETOUR : {0} | [css_useSkill] annule",
+  "rewind_cancel_info": "Retour annulé",
 
   "richboy": "Gosse de Riche",
   "richboy_desc": "Vous recevez une somme d’argent aléatoire au début du round",
@@ -767,5 +780,42 @@
 
   "menu_controlls_scroll": "W/S - Défilement",
   "menu_controlls_padding": "    |    ",
-  "menu_controlls_select": "E - Sélectionner"
+  "menu_controlls_select": "E - Sélectionner",
+  "menu_controlls_close": "R - Fermer",
+  "wheel_vip": "Chances accrues",
+  "rarity_common": "Commun",
+  "rarity_uncommon": "Peu commun",
+  "rarity_rare": "Rare",
+  "rarity_epic": "Épique",
+  "rarity_legendary": "Légendaire",
+  "hud_edit_title": "Éditeur de HUD",
+  "hud_edit_hint": "Clique sur une case pour y déplacer l'élément choisi",
+  "hud_edit_elements": "Éléments",
+  "hud_edit_size": "Taille",
+  "hud_edit_background": "Fond",
+  "hud_edit_position": "Position",
+  "hud_edit_default": "Défaut",
+  "hud_edit_center": "Centrer",
+  "hud_edit_all": "Tous",
+  "hud_edit_apply": "Appliquer taille et fond",
+  "hud_edit_reset": "Réinitialiser",
+  "hud_edit_side": "Déplacer la fenêtre de l'autre côté",
+  "hud_edit_el_skill": "Compétence",
+  "hud_edit_el_curse": "Malédictions",
+  "hud_edit_el_report": "Rapport de dégâts",
+  "hud_edit_el_wheel": "Roue",
+  "hud_edit_el_menu": "Menu de sélection",
+  "set_health": "La santé a été définie.",
+  "planted_bomb_spawned": "Une bombe plantée a été créée. Elle explosera dans {0} secondes.",
+  "bot_placed_not_found": "Aucun bot à placer n'a été trouvé.",
+  "bot_placed": "Le bot a été placé à votre position.",
+  "selectplayerskill_used_info": "Votre compétence a déjà été utilisée.",
+  "secondwind": "Second souffle",
+  "secondwind_desc": "Une fois par round, un tir qui vous laisserait à {0} PV ou moins vous soigne instantanément de {1} PV et réduit les dégâts subis de {2}% pendant {3} s",
+  "secondwind_triggered": "Second souffle activé !",
+  "scavenger": "Charognard",
+  "scavenger_desc": "Chaque élimination restaure {0} PV et vous donne {1}$",
+  "laststand": "Dernier rempart",
+  "laststand_desc": "Lorsque vous devenez le dernier survivant de votre équipe, vous récupérez instantanément {0} PV et obtenez {1} d'armure",
+  "laststand_triggered": "Dernier rempart ! Vous êtes le dernier debout."
 }

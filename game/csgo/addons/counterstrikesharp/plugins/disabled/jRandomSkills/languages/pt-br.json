@@ -17,10 +17,10 @@
   "airstrike_hud": "Escolha o alvo: {0}s",
 
   "anomaly": "Máquina do Tempo",
-  "anomaly_desc": "Pressione [css_useSkill] para voltar alguns segundos no tempo",
+  "anomaly_desc": "Clique em [css_useSkill] para se teleportar para onde você estava há {0} segundos. Só você se move: vida e jogadores mortos não voltam",
 
   "antyflash": "Anti-Flash",
-  "antyflash_desc": "Você é imune a flashes, e flashbangs duram 7 segundos",
+  "antyflash_desc": "Você é imune a granadas de luz, e suas granadas de luz duram 7 segundos",
 
   "antyhead": "Cabeça de Ferro",
   "antyhead_desc": "Você não recebe dano de headshots",
@@ -37,7 +37,7 @@
   "areareaper_bombsite_disabled": "Este local de bomba foi desativado!",
   "areareaper_owner_dead_info": "O Ceifador de Bombsite morreu: a área {0} está aberta de novo!",
 
-  "armored": "Super Tiro",
+  "armored": "Blindado",
   "armored_desc": "Seu dano é multiplicado por um valor aleatório",
   "armored_desc2": "Seu multiplicador de dano é: x{0}",
 
@@ -56,7 +56,7 @@
   "bankrupt_select_info": "Escolha jogador p/ ficar pobre:",
 
   "baseball": "Decoy Aleluia",
-  "baseball_desc": "Sua decoy ricocheteia nas paredes e mata instantaneamente um inimigo ao acertá-lo",
+  "baseball_desc": "Sua granada de distração ricocheteia nas paredes e mata instantaneamente um inimigo ao acertá-lo",
 
   "behind": "Pião do Baú",
   "behind_desc": "Você tem uma chance aleatória de girar um inimigo 180 graus ao acertá-lo",
@@ -70,7 +70,7 @@
   "blademaster_desc": "Enquanto segura a faca, você tem chance de desviar de um tiro",
 
   "blastshot": "Tiro Explosivo",
-  "blastshot_desc": "Pressione Attack2 com a MP5 para disparar uma granada HE",
+  "blastshot_desc": "Pressione Attack2 com a MP5 para disparar uma granada explosiva",
 
   "bounty": "Recompensa",
   "bounty_desc": "Coloque um preço na cabeça de um inimigo; quem o matar leva o dinheiro",
@@ -87,7 +87,7 @@
   "bowlegs_disable_info": "Suas pernas voltaram ao normal.",
 
   "breachzone": "Zona de Ruptura",
-  "breachzone_desc": "Sua isca cria uma área que aumenta o dano e a resistência a ele",
+  "breachzone_desc": "Sua granada de distração cria uma área que aumenta o dano e a resistência a ele",
   "breachzone_hud": "DMG: +{0}% | RES: +{1}%",
 
   "bunnyhop": "Coelho",
@@ -134,6 +134,16 @@
   "cypher": "CFTV",
   "cypher_desc": "Clique em [css_useSkill] para criar/mudar para uma câmera",
   "cypher_nospace": "A câmera deve ser posicionada em ângulo reto com a parede",
+  "cypher_hud_date": "DATA: {0}",
+  "cypher_hud_encryption": "CRIPTOGRAFIA: ATIVADA",
+  "cypher_hud_rec": "REC",
+  "cypher_hud_time": "INÍCIO DA GRAVAÇÃO: {0}",
+  "cypher_hud_live": "[ TRANSMISSÃO AO VIVO ]",
+  "cypher_hud_camera_name": "CÂM: {0}",
+  "cypher_hud_system": "SISTEMA ONLINE",
+  "cypher_hud_signal": "SEM PERDA DE SINAL",
+  "cypher_hud_zoom": "ZOOM ÓPTICO: 1.0x",
+  "cypher_hud_track": "RASTREAMENTO AUTOMÁTICO: DESATIVADO",
 
   "darkness": "Escuridão",
   "darkness_desc": "Aplica um efeito de escuridão a um inimigo escolhido",
@@ -218,7 +228,7 @@
   "fastreload_desc": "Clique em [css_useSkill] para recarregar a arma que você está segurando",
 
   "firerain": "Chuva de Fogo",
-  "firerain_desc": "Jogue uma isca para chamar uma chuva de Molotovs",
+  "firerain_desc": "Jogue uma granada de distração para chamar uma chuva de Molotovs",
 
   "flash": "Ligeirinho",
   "flash_desc": "Velocidade de movimentação aleatória no início da rodada",
@@ -237,8 +247,8 @@
   "friendlyfire": "Fogo Amigo",
   "friendlyfire_desc": "Atirar em companheiros de equipe os cura",
 
-  "frozendecoy": "Decoy Congelante",
-  "frozendecoy_desc": "Sua decoy congela os players próximos",
+  "frozendecoy": "Distração Congelante",
+  "frozendecoy_desc": "Sua granada de distração deixa lentos os jogadores próximos",
 
   "gambler": "Tigrinho",
   "gambler_desc": "Selecione uma habilidade da lista.",
@@ -262,7 +272,7 @@
   "glasscannon_hud": "Vida máx.: {0} | Dano: +{1}%",
 
   "glaz": "Smoke Transparente",
-  "glaz_desc": "Smokes tornam-se transparentes para você",
+  "glaz_desc": "Você enxerga através de granadas de fumaça",
 
   "glitch": "Sem Mapa",
   "glitch_desc": "Desativa o radar de um inimigo escolhido",
@@ -285,14 +295,14 @@
   "grapple_no_anchor_info": "Nenhuma superfície para prender o gancho.",
   "grapple_pulling_info": "PUXANDO",
 
-  "gravitydecoy": "Chamariz Gravitacional",
-  "gravitydecoy_desc": "Seu chamariz muda a gravidade de todos que estão por perto",
+  "gravitydecoy": "Distração Gravitacional",
+  "gravitydecoy_desc": "Sua granada de distração muda a gravidade de todos que estão por perto",
 
   "grenadier": "Bomberman",
-  "grenadier_desc": "Você tem HEs infinitas",
+  "grenadier_desc": "Você tem granadas explosivas infinitas",
 
   "healingsmoke": "Smoke Amiga",
-  "healingsmoke_desc": "Suas smokes curam",
+  "healingsmoke_desc": "Suas granadas de fumaça curam",
   "healingsmoke_hud": "Cura: {0} de vida/s",
 
   "healingchicken": "Galinha Curadora",
@@ -307,10 +317,10 @@
   "hermit_hud": "Ao matar: +{0} de vida",
 
   "holyhandgrenade": "Granada Obesa",
-  "holyhandgrenade_desc": "HEs causam dano dobrado e têm alcance dobrado",
+  "holyhandgrenade_desc": "Suas granadas explosivas causam dano dobrado e têm alcance dobrado",
 
   "homingnades": "Granadas Teleguiadas",
-  "homingnades_desc": "Suas granadas (exceto fumaça) são atraídas por inimigos",
+  "homingnades_desc": "Suas granadas (exceto as de fumaça) são atraídas por inimigos",
 
   "hotbomb": "Bomba Quente",
   "hotbomb_desc": "Enquanto você estiver vivo, a bomba causa dano ao portador",
@@ -322,7 +332,9 @@
   "hunter_desc": "Inimigos com {0}% de vida ou menos aparecem no seu radar",
 
   "iana": "Holograma",
-  "iana_desc": "Clique em [css_useSkill] para controlar seu holograma por alguns segundos",
+  "iana_desc": "Clique em [css_useSkill] para explorar como holograma por {0} segundos, sem armas. Seu corpo fica no lugar; clique de novo ou leve um tiro para voltar a ele",
+  "iana_hud_active": "HOLOGRAMA ATIVO",
+  "iana_hud_timer": "TEMPO RESTANTE: {0}s",
 
   "illiterate": "Analfabeto",
   "illiterate_desc": "Enquanto você estiver vivo, seus inimigos não conseguem ler",
@@ -384,7 +396,7 @@
   "jumpingjack_hud": "Pulo +{0} de vida",
 
   "killerflash": "Flash Mortal",
-  "killerflash_desc": "Qualquer pessoa cega pela sua flash morre (incluindo você)",
+  "killerflash_desc": "Qualquer pessoa totalmente cega pela sua granada de luz morre (incluindo você)",
   "killerflash_hud": "Inimigos cegos por {0}s+ morrem",
 
   "knockback": "Repulsão",
@@ -406,11 +418,11 @@
   "longzeus": "Zeus Longo",
   "longzeus_desc": "Zeus causa dano independentemente da distância",
 
-  "magneticdecoy": "Decoy Magnético",
-  "magneticdecoy_desc": "Seu decoy atrai jogadores próximos para si mesmo",
+  "magneticdecoy": "Distração Magnética",
+  "magneticdecoy_desc": "Sua granada de distração atrai jogadores próximos para si",
 
   "magneto": "Magneto",
-  "magneto_desc": "Todas as granadas inimigas są repelidas para longe de você",
+  "magneto_desc": "Todas as granadas inimigas são repelidas para longe de você",
 
   "magnifier": "Lupa",
   "magnifier_desc": "Força a tela do inimigo a dar um zoom, reduzindo seu campo de visão",
@@ -423,7 +435,7 @@
   "medic_desc": "Clique em [css_useSkill] para usar uma injeção que restaura 50 de vida",
 
   "miner": "Mineiro de Bombas",
-  "miner_desc": "Sua granada HE só explode quando há um inimigo por perto",
+  "miner_desc": "Sua granada explosiva só explode quando há um inimigo por perto",
 
   "moneyswap": "Troca de Grana",
   "moneyswap_desc": "Escolha um jogador para trocar de dinheiro com ele",
@@ -560,8 +572,9 @@
   "returntosender_desc": "O primeiro tiro em um inimigo o envia de volta a sua base",
 
   "rewind": "Retroceder",
-  "rewind_desc": "Clique em [css_useSkill] para deixar uma marca aqui e voltar a ela logo depois",
-  "rewind_pending_info": "RETORNO: {0}",
+  "rewind_desc": "Clique em [css_useSkill] para deixar uma marca: após {0} segundos você é teleportado até ela. Clique de novo para cancelar",
+  "rewind_pending_info": "RETORNO: {0} | [css_useSkill] cancela",
+  "rewind_cancel_info": "Retorno cancelado",
 
   "richboy": "Filhinho de Papai",
   "richboy_desc": "Você recebe uma quantidade aleatória de dinheiro no início da rodada",
@@ -590,17 +603,17 @@
   "shade_nospace": "Sem espaço disponível",
 
   "shortbomb": "Pavio Longo",
-  "shortbomb_desc": "A bomba demora muito mais para explodir",
+  "shortbomb_desc": "A bomba explode muito mais rápido",
 
   "silent": "Shhhiu!",
   "silent_desc": "Seus passos e pulos são silenciosos para OUTROS jogadores",
 
-  "smoker": "Tiryaki",
-  "smoker_desc": "Sis bombalarınız asla bitmez",
+  "smoker": "Fumante",
+  "smoker_desc": "Suas granadas de fumaça nunca acabam",
 
   "sniperelite": "Sniper do BOPE",
   "sniperelite_desc": "Clique em [css_useSkill] para trocar sua arma atual por uma AWP",
-  "sniperelite_customname": "Keskin Nişancı Elit Yeteneği",
+  "sniperelite_customname": "Habilidade Sniper Elite",
 
   "soldier": "Soldado",
   "soldier_desc": "Seus tiros causam mais dano",
@@ -651,13 +664,13 @@
   "throwingknife_desc": "Clique em [css_useSkill] para lançar uma faca. Mas cuidado com os outros",
 
   "thundergod": "Deus do Trovão",
-  "thundergod_desc": "Sua decoy atinge inimigos próximos com raios",
+  "thundergod_desc": "Sua granada de distração atinge inimigos próximos com raios",
 
   "titan": "Titã",
   "titan_desc": "Você cresce, ganha muita vida e causa mais dano",
 
-  "toxicsmoke": "Smoke Tóxica",
-  "toxicsmoke_desc": "Suas smokes causam dano",
+  "toxicsmoke": "Fumaça Tóxica",
+  "toxicsmoke_desc": "Suas granadas de fumaça causam dano",
   "toxicsmoke_hud": "Dano: {0}/s",
 
   "tripwire": "Fio de Armadilha",
@@ -767,5 +780,42 @@
 
   "menu_controlls_scroll": "W/S - Rolar",
   "menu_controlls_padding": "    |    ",
-  "menu_controlls_select": "E - Selecionar"
+  "menu_controlls_select": "E - Selecionar",
+  "menu_controlls_close": "R - Fechar",
+  "wheel_vip": "Mais sorte",
+  "rarity_common": "Comum",
+  "rarity_uncommon": "Incomum",
+  "rarity_rare": "Rara",
+  "rarity_epic": "Épica",
+  "rarity_legendary": "Lendária",
+  "hud_edit_title": "Editor de HUD",
+  "hud_edit_hint": "Clique em um quadrado para mover o elemento selecionado",
+  "hud_edit_elements": "Elementos",
+  "hud_edit_size": "Tamanho",
+  "hud_edit_background": "Fundo",
+  "hud_edit_position": "Posição",
+  "hud_edit_default": "Padrão",
+  "hud_edit_center": "Centro",
+  "hud_edit_all": "Todos",
+  "hud_edit_apply": "Aplicar tamanho e fundo",
+  "hud_edit_reset": "Redefinir",
+  "hud_edit_side": "Mover a janela para o outro lado",
+  "hud_edit_el_skill": "Habilidade",
+  "hud_edit_el_curse": "Maldições em você",
+  "hud_edit_el_report": "Relatório de dano",
+  "hud_edit_el_wheel": "Roleta",
+  "hud_edit_el_menu": "Menu de seleção",
+  "set_health": "A vida foi definida.",
+  "planted_bomb_spawned": "Uma bomba plantada foi criada. Ela explodirá em {0} segundos.",
+  "bot_placed_not_found": "Nenhum bot encontrado para posicionar.",
+  "bot_placed": "O bot foi posicionado na sua posição.",
+  "selectplayerskill_used_info": "Sua habilidade já foi usada.",
+  "secondwind": "Segundo Fôlego",
+  "secondwind_desc": "Uma vez por rodada, um golpe que deixaria você com {0} de vida ou menos cura instantaneamente {1} de vida e reduz o dano recebido em {2}% por {3} s",
+  "secondwind_triggered": "Segundo Fôlego ativado!",
+  "scavenger": "Catador",
+  "scavenger_desc": "Cada abate restaura {0} de vida e dá a você {1}$",
+  "laststand": "Última Resistência",
+  "laststand_desc": "Quando você se torna o último sobrevivente da equipe, recupera {0} de vida instantaneamente e recebe {1} de colete",
+  "laststand_triggered": "Última Resistência! Você é o último de pé."
 }
